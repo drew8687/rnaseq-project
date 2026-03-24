@@ -1,0 +1,30 @@
+# ── Données brutes (volumineuses — ne pas versionner) ─────────
+data/*.gz
+data/*.tar.gz
+data/*.rds
+data/*.csv
+data/GSE*/
+data/*.soft.gz
+data/*.matrix.gz
+
+# Exceptions — versionner seulement les petits fichiers d'exemple
+!data/metadata.csv
+
+# ── Résultats générés (optionnel — versionner les figures) ────
+# Décommenter pour exclure les résultats :
+# results/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.Rhistory
+*.RData
+*.Ruserdata
+
+# RStudio
+.Rproj.user/
+*.Rproj
+
+# Logs
+*.log
+Rplots.pdf
